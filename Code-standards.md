@@ -1,4 +1,5 @@
 ## HTML standards
+### Code
 
 * We divide our code into big blocks/sections like Header, Featuring, Subscriptions etc. Every big category we’ll comment like this, in our HTML file:
 `<!—HEADER BLOCK, BUILT BY DIANA -->` 
