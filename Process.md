@@ -12,7 +12,58 @@
 * when you're ready, issue a pull request at Github. Make sure to add `closes #33` in the description or title
 * after review and after the PR is going to be closed, the card moves to **done**. (works only for merging into default branch). 
 
+## Git
+
+### Repo
+* go into your desired folder in the command line
+* `git clone https://github.com/chingu-voyage4/Geckos-Team-28.git`
+* **!!!!!** `git checkout dev` move outta master **!!!!!**
+* **!!!!!** don't modify anything on dev **!!!!!**
+* Follow the guidelines under Waffle for creating branches
+
+
+### Process
+* before coding pull changes from the `dev` branch
+
+### Branches
+* follow the guides under Waffle for naming branches (at the top of this same page)
+
+### [Commits](https://github.com/erlang/otp/wiki/writing-good-commit-messages)
+
+* Write the summary line and description of what you have done in the imperative mode, that is as if you were commanding someone. Start the line with "Fix", "Add", "Change" instead of "Fixed", "Added", "Changed".
+* Always leave the second line blank.
+* Line break the commit message (to make the commit message readable without having to scroll horizontally in git).
+
+Example
+```
+Short (50 chars or less) summary of changes
+
+More detailed explanatory text, if necessary.  Wrap it to about 72
+characters or so.  In some contexts, the first line is treated as the
+subject of an email and the rest of the text as the body.  The blank
+line separating the summary from the body is critical (unless you omit
+the body entirely); tools like rebase can get confused if you run the
+two together.
+
+Further paragraphs come after blank lines.
+
+  - Bullet points are okay, too
+
+  - Typically a hyphen or asterisk is used for the bullet, preceded by a
+    single space, with blank lines in between, but conventions vary here
+```
+
 ## SCSS 
+
+### Process
+
+* use the command line to transform scss into css
+* open command line
+* go into your folder's directory
+* go into `styles` folder
+* write `sass --watch scss:css
+* profit
+
 
 ### [Folder structure](https://github.com/HugoGiraudel/sass-boilerplate/tree/master/stylesheets)
 
@@ -72,35 +123,3 @@
 
 * help me out with this one
 
-## Git
-
-### Process
-* before coding pull changes from the `dev` branch
-
-### Branches
-* follow the guides under Waffle for naming branches (at the top of this same page)
-
-### [Commits](https://github.com/erlang/otp/wiki/writing-good-commit-messages)
-
-* Write the summary line and description of what you have done in the imperative mode, that is as if you were commanding someone. Start the line with "Fix", "Add", "Change" instead of "Fixed", "Added", "Changed".
-* Always leave the second line blank.
-* Line break the commit message (to make the commit message readable without having to scroll horizontally in git).
-
-Example
-```
-Short (50 chars or less) summary of changes
-
-More detailed explanatory text, if necessary.  Wrap it to about 72
-characters or so.  In some contexts, the first line is treated as the
-subject of an email and the rest of the text as the body.  The blank
-line separating the summary from the body is critical (unless you omit
-the body entirely); tools like rebase can get confused if you run the
-two together.
-
-Further paragraphs come after blank lines.
-
-  - Bullet points are okay, too
-
-  - Typically a hyphen or asterisk is used for the bullet, preceded by a
-    single space, with blank lines in between, but conventions vary here
-```
