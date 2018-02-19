@@ -67,3 +67,40 @@
 * the only file we should be ashamed of for using (jk not jk)
 * put all the CSS declarations, hacks and things you are not proud of in this file. (ex `!important`)
 * **make sure you explain why you used the 'hack' so that at a later time you could come back and fix it**
+
+## JavaScript
+
+* help me out with this one
+
+## Git
+
+### Process
+* before coding pull changes from the `dev` branch
+
+### Branches
+* follow the guides under Waffle for naming branches (at the top of this same page)
+
+### [Commits](https://github.com/erlang/otp/wiki/writing-good-commit-messages)
+
+* Write the summary line and description of what you have done in the imperative mode, that is as if you were commanding someone. Start the line with "Fix", "Add", "Change" instead of "Fixed", "Added", "Changed".
+* Always leave the second line blank.
+* Line break the commit message (to make the commit message readable without having to scroll horizontally in git).
+
+Example
+```
+Short (50 chars or less) summary of changes
+
+More detailed explanatory text, if necessary.  Wrap it to about 72
+characters or so.  In some contexts, the first line is treated as the
+subject of an email and the rest of the text as the body.  The blank
+line separating the summary from the body is critical (unless you omit
+the body entirely); tools like rebase can get confused if you run the
+two together.
+
+Further paragraphs come after blank lines.
+
+  - Bullet points are okay, too
+
+  - Typically a hyphen or asterisk is used for the bullet, preceded by a
+    single space, with blank lines in between, but conventions vary here
+```
