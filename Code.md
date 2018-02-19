@@ -83,3 +83,6 @@ h1 {
 #### Extend
 * Stick to extending placeholders, not existing CSS selectors. 
 * Extend a placeholder as few times as possible in order to avoid side effects.
+
+## JavaScript
+* help, pls
