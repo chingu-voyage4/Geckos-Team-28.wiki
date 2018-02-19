@@ -62,3 +62,8 @@
 #### main.scss
 * the only Sass file from the whole code base not to begin with an underscore. 
 * this file should not contain anything but @import and comments.
+
+#### _shame.scss
+* the only file we should be ashamed of for using (jk not jk)
+* put all the CSS declarations, hacks and things you are not proud of in this file. (ex `!important`)
+* **make sure you explain why you used the 'hack' so that at a later time you could come back and fix it**
