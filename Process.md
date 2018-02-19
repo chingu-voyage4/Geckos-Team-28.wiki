@@ -17,8 +17,7 @@
 ### Repo
 * go into your desired folder in the command line
 * `git clone https://github.com/chingu-voyage4/Geckos-Team-28.git`
-* **!!!!!** `git checkout dev` move outta master **!!!!!**
-* **!!!!!** don't modify anything on dev **!!!!!**
+* **!!!!!** don't modify anything on `master` or `dev` **!!!!!**
 * Follow the guidelines under Waffle for creating branches
 
 
