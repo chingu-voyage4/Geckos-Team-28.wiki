@@ -60,7 +60,7 @@ Further paragraphs come after blank lines.
 * open command line
 * go into your folder's directory
 * go into `styles` folder
-* write `sass --watch scss:css
+* write `sass --watch scss:css`
 * profit
 
 
