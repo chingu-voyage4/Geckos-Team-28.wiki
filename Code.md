@@ -16,17 +16,6 @@
 
 ### Code
 
-* commenting 
-```
-/*********************************************************** example big block
-**Diana **/
-
-//**example inner block**//
-h1 {
-  color: red;
-}
-```
-
 ### [Key Principles](https://sass-guidelin.es/#too-long-didnt-read)
 * Sass should be kept as simple as it can be. Avoid building complex systems unless absolutely necessary. 
 * Keep in mind that sometimes KISS (Keep It Simple, Stupid) is better than DRY (Don’t Repeat Yourself).
@@ -74,7 +63,18 @@ h1 {
 
 #### Commenting
 * CSS is a tricky language; do not hesitate to write very extensive comments about things that look (or are) fishy. 
-* For variables, functions, mixins and placeholders establishing a public API, use SassDoc comments. 
+* For variables, functions, mixins and placeholders establishing a public API, use SassDoc comments.
+* Divide sections using comments such as:  
+```
+/*********************************************************** example big block
+**Diana **/
+
+//**example inner block**//
+h1 {
+  color: red;
+}
+```
+
 
 #### Variables
 * Do use the !default flag for any variable part of a public API that can be safely changed. 
