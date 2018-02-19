@@ -11,3 +11,54 @@
 * push away
 * when you're ready, issue a pull request at Github. Make sure to add `closes #33` in the description or title
 * after review and after the PR is going to be closed, the card moves to **done**. (works only for merging into default branch). 
+
+## SCSS 
+
+### [Folder structure](https://github.com/HugoGiraudel/sass-boilerplate/tree/master/stylesheets)
+
+#### abstracts 
+* `_functions.scss`
+* `_mixins.scss`
+* `_variables.scss`
+
+* The abstracts folder gathers all Sass tools and helpers used across the project. 
+* Every global variable, function, mixin and placeholder should be put in here.
+* The rule of thumb for this folder is that it should not output a single line of CSS when compiled on its own. 
+* These are nothing but Sass helpers.
+
+#### base
+* `_base.scss`
+* `_fonts.scss`
+* `_helpers.scss`
+* `_typography.scss`
+
+
+* the boilerplate code for the project. In there, you might find some typographic rules, and probably a stylesheet, defining some standard styles for commonly used HTML elements.
+
+#### components
+* `_button.scss`
+
+* It contains all kind of specific modules like a slider, a loader, a widget, and basically anything along those lines. 
+
+#### layout
+* `_header.scss`
+* `_footer.scss`
+
+* defines the global wireframe
+* contains everything that takes part in laying out the site or application. This folder could have stylesheets for the main parts of the site (header, footer, navigation, sidebar…), the grid system or even CSS styles for all the forms.
+
+#### pages
+* `_home.scss`
+* `_page2.scss`
+
+* page-specific styles
+
+#### vendors
+* `_normalize.scss`
+
+* `vendors` contains all the CSS files from external libraries and frameworks – Normalize, Bootstrap, jQueryUI, FancyCarouselSliderjQueryPowered, and so on. Putting those aside in the same folder is a good way to say “Hey, this is not from me, not my code, not my responsibility”.
+* do **not** overwrite this
+
+#### main.scss
+* the only Sass file from the whole code base not to begin with an underscore. 
+* this file should not contain anything but @import and comments.
