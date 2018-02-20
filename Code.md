@@ -85,4 +85,16 @@ h1 {
 * Extend a placeholder as few times as possible in order to avoid side effects.
 
 ## JavaScript
-* help, pls
+* Indentation is with tabs, not spaces
+* Write comments if there is a need for it, but not for self-explanatory code. use them when the code is a mess, function is big, or somehow unreadable Always add a blank line before comments. There should be no code just above a comment.
+* Lines should not extend beyond 80 characters
+* Always add curly braces for if/else/for/while/try, even when the code inside only fills 1 line (Readability issue)
+* if ; marks the end of the statement, it should also mark the end of the line. Few exceptions, ex. for (int i = 0; i < 10; i++) etc.
+* ? and : in a ternary operator must always have space on both side. Do "i > 0 ? true : false", not "i > 0 ?true:false"
+* No filler space in constructs ( do {}, not { } )
+* Always add new line at the end of the code (best practice)
+* Always do type checks when comparing, unless there's a specific reason not to (do ===, not == )
+* jQuery uses double quotes (as far as I have seen)
+* Always use semicolon, even though JS / jQuery has ASI
+* Naming in js / jQuery is camelcase - not with "-" as css.
+* Names should be descriptive, but not extreme. Keep it as short as possible
